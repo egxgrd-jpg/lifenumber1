@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-02T00:00:00Z",
+  "pnl": 12.84,
+  "winrate": 68.4,
+  "trades": [
+    {
+      "pair": "SOLUSDT",
+      "side": "LONG",
+      "result": 3.42,
+      "exit_reason": "EMA cross",
+      "time": "02 Dec 00:00"
+    },
+    {
+      "pair": "AVAXUSDT",
+      "side": "SHORT",
+      "result": -0.86,
+      "exit_reason": "Stop loss",
+      "time": "01 Dec 20:00"
+    },
+    {
+      "pair": "NEARUSDT",
+      "side": "LONG",
+      "result": 2.17,
+      "exit_reason": "Take profit",
+      "time": "01 Dec 16:00"
+    }
+  ],
+  "radar": [
+    {"pair": "SOLUSDT", "trend": "ВВЕРХ", "ema50": "146.28", "ema200": "139.74"},
+    {"pair": "AVAXUSDT", "trend": "ВНИЗ", "ema50": "36.42", "ema200": "38.11"},
+    {"pair": "NEARUSDT", "trend": "ВВЕРХ", "ema50": "5.18", "ema200": "4.91"}
+  ]
+}
